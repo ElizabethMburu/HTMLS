@@ -1,0 +1,35 @@
+body {
+    background-color: lavender; 
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color: #333;
+    margin-top: 20px;
+}
+.container {
+    display: flex;
+    background-color: red;
+    justify-content: center;
+    align-items: center;
+    max-width: 800px;
+    height: 200px;
+    margin-top: 20px;
+}
+
+.imagearea img {
+    width: 180px;
+    height: 180px;
+    border-radius: 2px;
+    border: 3px;
+    margin-right: 20px;
+}
+
+.content{
+    text-align: left;
+    background-color: white;
+    padding: 55px;
+    border-radius: 10px;
+}
